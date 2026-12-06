@@ -54,7 +54,7 @@ window.PORTFOLIO_PROJECTS = [
       "Learning progress tracking"
     ],
     stack: ["React", "Node.js", "MongoDB"],
-    repo: "https://github.com/YOUR_USERNAME/novara",
+    repo: "https://github.com/Laila-web111/novara",
     preview: "learning"
   },
   {
@@ -70,7 +70,7 @@ window.PORTFOLIO_PROJECTS = [
       "Map integration"
     ],
     stack: ["JavaScript", "API", "CSS"],
-    repo: "https://github.com/YOUR_USERNAME/aurelia",
+    repo: "https://github.com/Laila-web111/aurelia",
     preview: "travel"
   },
 
@@ -88,7 +88,7 @@ window.PORTFOLIO_PROJECTS = [
       "Personalized recommendations"
     ],
     stack: ["React", "JavaScript", "PHP", "MySQL"],
-    repo: "https://github.com/YOUR_USERNAME/planova",
+    repo: "https://github.com/Laila-web111/planova",
     preview: "planning"
   },
   {
@@ -104,7 +104,7 @@ window.PORTFOLIO_PROJECTS = [
       "Client-focused website design"
     ],
     stack: ["HTML", "CSS", "JavaScript"],
-    repo: "https://github.com/YOUR_USERNAME/lenyra",
+    repo: "https://github.com/Laila-web111/lenyra",
     preview: "agency"
   }
 ];
