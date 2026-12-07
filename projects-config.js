@@ -36,7 +36,7 @@ window.PORTFOLIO_PROJECTS = [
       "Weather forecast",
       "Weather API integration"
     ],
-    stack: ["JavaScript", "API", "CSS"],
+    stack: ["HTML", "CSS", "JAVASCRIPT" ,"API"],
     repo: "https://github.com/laila-web111/WeatherApp",
     preview: "weather"
   },
@@ -53,7 +53,7 @@ window.PORTFOLIO_PROJECTS = [
       "Student dashboard",
       "Learning progress tracking"
     ],
-    stack: ["React", "Node.js", "MongoDB"],
+    stack: ["HTML", "CSS", "JAVASCRIPT"],
     repo: "https://github.com/Laila-web111/novara",
     preview: "learning"
   },
@@ -69,7 +69,7 @@ window.PORTFOLIO_PROJECTS = [
       "Travel itinerary planner",
       "Map integration"
     ],
-    stack: ["JavaScript", "API", "CSS"],
+    stack: ["HTML", "JAVASCRIPT", "CSS"],
     repo: "https://github.com/Laila-web111/aurelia",
     preview: "travel"
   },
@@ -87,7 +87,7 @@ window.PORTFOLIO_PROJECTS = [
       "Productivity dashboard",
       "Personalized recommendations"
     ],
-    stack: ["React", "JavaScript", "PHP", "MySQL"],
+    stack: ["HTML", "JavaScript", "CSS"],
     repo: "https://github.com/Laila-web111/planova",
     preview: "planning"
   },
